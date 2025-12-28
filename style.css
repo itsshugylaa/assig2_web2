@@ -1,0 +1,17 @@
+body {
+font-family: Arial, sans-serif;
+background: #eef2f3;
+}
+
+
+.container {
+max-width: 400px;
+margin: auto;
+padding: 20px;
+}
+
+
+button {
+margin-top: 10px;
+width: 100%;
+}
