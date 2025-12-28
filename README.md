@@ -99,13 +99,13 @@ http://localhost:3000
 
 ## Screenshots
 
-### Weather Data
+### Weather Data, News API
 ![Weather](screen1.png)
 
-### News API
+### Postman Test (png1)
 ![News](screen2.png)
 
-### Postman Test
+### Postman Test (png2)
 ![Postman](screen3.png)
 
 ---
