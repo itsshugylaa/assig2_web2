@@ -70,8 +70,8 @@ npm install
 2. Add API keys to `.env` file:
 
 ```
-OPENWEATHER_API_KEY=your_key
-NEWS_API_KEY=your_key
+OPENWEATHER_API_KEY=9766be2857ec565afdb0753a0f00f37e
+NEWS_API_KEY=2cdfab1656b64898911df92f19ba2709
 ```
 
 3. Start the server:
